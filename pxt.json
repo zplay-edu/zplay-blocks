@@ -1,0 +1,9 @@
+{
+    "name": "zplay-blocks",
+    "version": "0.0.1",
+    "description": "ZPLAY 수업용 블록 (시험용)",
+    "dependencies": { "core": "*", "builder": "*" },
+    "files": ["main.ts", "README.md"],
+    "supportedTargets": ["minecraft"],
+    "public": true
+}
